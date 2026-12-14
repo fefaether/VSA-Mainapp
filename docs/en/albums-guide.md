@@ -20,7 +20,7 @@ Enter an album name in the search field and click **Search** to filter the list.
 
 - Use **Add from Gallery** in an album to open Gallery selection mode, then select photos to add.
 - You can also use **Add to Album** in Gallery bulk selection mode. An album can contain up to 200 photos.
-- Click **Edit** to change the description, remove photos from the album, or drag photos to reorder them.
+- Click **Edit** to change the description or drag photos to reorder them. Click photos to select them, then use **Exclude from album** in the tray at the bottom to remove them together.
 - While editing, use **Discard changes** to restore the draft or **Done** to save it.
 
 Removing a photo from an album does not delete the original file. Click a photo to open its detail sidebar.
