@@ -1,8 +1,17 @@
 # Camera Controller Guide
 
-## How to open
+Camera Controller is an **optional plugin** that you can enable only when you need it.
 
-Open **Camera Controller** from the VSA sidebar.
+- It is **off by default on new installs** (existing environments with a saved settings file keep it enabled).
+- **Automatic recording of camera metadata is a core feature.** Even while the Camera Controller plugin is off, VSA automatically records camera parameters at capture time as long as OSC is enabled in VRChat and VSA (see [VRChat Integration](vrchat-integration.md)).
+
+## How to enable and open
+
+1. Open [Game Settings](game-config.md) from the VSA sidebar.
+2. Open the **Plugins** tab at the top and turn on **Camera Controller**.
+3. **Camera Controller** appears in the sidebar; click it to open the screen.
+
+Turning the plugin off hides it from the sidebar and tutorial list and stops controller OSC polling.
 
 ![Camera Controller screen](../assets/screenshots/en/controller-overview.webp)
 
@@ -27,9 +36,8 @@ The VirtualLens2 tab contains lens and camera settings. Value ranges are supplie
 ### Open from Menu
 
 **Steps**:
-1. Check sidebar menu (left side)
-2. Look for the "Camera Controller" item
-3. Click to open controller screen
+1. If "Camera Controller" is not shown in the sidebar, open **Game Settings > Plugins** and turn on **Camera Controller**
+2. Click "Camera Controller" in the left sidebar menu to open the screen
 
 ### Keyboard Shortcut
 
@@ -198,7 +206,7 @@ OSC (Open Sound Control) is a protocol that transmits parameters real-time over 
 
 #### Default Ports
 
-The receive port is assigned automatically by default. Standard manual ports are VSA receive (VRChat sends) `9001` and VSA send (VRChat receives) `9000`. You can also use the send port discovered through OSCQuery.
+Game Settings defaults are VSA receive (VRChat sends) `9001` and VSA send (VRChat receives) `9000`.
 
 #### Change Port Number
 
@@ -276,7 +284,7 @@ VirtualLens2 requires equipping an avatar with a VirtualLens2 camera in VRChat.
 1. Launch VRChat
 2. Open VRChat's OSC settings
 3. Check "Enable OSC"
-4. Verify the active receive port and send destination (standard manual ports are receive 9001 and send 9000)
+4. Verify VSA receive 9001 and VSA send 9000 (or the corresponding custom values)
 
 ### Verify VirtualLens2 Parameters
 
@@ -293,6 +301,17 @@ Check parameter names and value ranges against the documentation for the Virtual
 
 ## Troubleshooting
 
+### "Camera Controller" Does Not Appear in the Sidebar
+
+**Symptom**: The "Camera Controller" item is missing from the sidebar menu
+
+**Solutions**:
+1. Open **Game Settings** from the sidebar
+2. Select the **Plugins** tab
+3. Turn on the **Camera Controller** switch (off by default on new installs)
+
+You do not need to enable this plugin if you only want automatic recording of camera metadata when taking photos.
+
 ### OSC Communication Not Established
 
 **Symptom**: Status remains "Disconnected"
@@ -300,7 +319,7 @@ Check parameter names and value ranges against the documentation for the Virtual
 **Solutions**:
 1. Verify VRChat OSC settings
    - Confirm "Enable OSC" checked
-   - Check the active receive port and send destination in Game Settings
+   - Confirm the VSA receive/send ports match the corresponding VRChat ports (9001/9000 by default)
 2. Check firewall settings
    - Confirm firewall not blocking communication
    - Check security software settings

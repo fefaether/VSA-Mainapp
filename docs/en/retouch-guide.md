@@ -1,5 +1,9 @@
 # Retouch Feature Guide
 
+> **Retouch is a minimal, bonus feature.** VSA is built for organizing and managing photos. Retouch only covers basic, quick adjustments such as fixing brightness or checking how a photo looks, and it does not match the accuracy or features of dedicated editors.
+>
+> Except for EXIF Studio (camera info frames), we recommend using dedicated image editing software such as Lightroom, Photoshop, or darktable for serious retouching.
+
 ## How to open
 
 Open **Retouch (alpha)** from the sidebar, or open it from a photo's detail view in Gallery.

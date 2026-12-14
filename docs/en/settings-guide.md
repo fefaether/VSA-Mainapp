@@ -216,7 +216,7 @@ See [Keyboard Shortcuts Complete List](keyboard-shortcuts.md) for detailed infor
 
 The Game Settings panel in Settings contains the sidebar Game Settings **Display Settings**: watch, output, and log folders plus OSC. Switches and fields save automatically; there is no manual Save button.
 
-Configure Steam, Virtual Desktop, and VRChat outage notifications in [Game Settings](game-config.md) > **Plugins**. Review the event history in its **Time Machine** tab.
+Configure Steam, Virtual Desktop, VRChat outage notifications, Camera Controller, and other plugins in [Game Settings](game-config.md) > **Plugins**. Review the event history in its **Time Machine** tab.
 
 The Steam plugin details show its current operation and the launch options passed to VRChat. If Steam settings changed elsewhere, VSA displays a warning and does not overwrite them automatically.
 

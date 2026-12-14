@@ -52,7 +52,7 @@ The participants list includes the usernames of everyone who was in the instance
 
 ## Camera Parameters
 
-The captured camera type and OSC parameters are recorded when available. The fields depend on the camera, avatar, and OSC state at capture time.
+The captured camera type and OSC parameters are recorded when available. The fields depend on the camera, avatar, and OSC state at capture time. Automatic recording of camera info is a core feature and works even while the [Camera Controller](controller-guide.md) plugin is off.
 
 ### VirtualLens2
 
@@ -80,7 +80,7 @@ If focus, aberration, composition, or other values were saved, the photo detail'
 
 ### FishEye / TelePortraitLens
 
-Both are controllable from Camera Controller. When a TelePortraitLens snapshot is stored, the photo detail shows a dedicated section. FishEye is currently focused on controller operation and has no dedicated photo-detail section.
+When the Camera Controller plugin is enabled, both can also be controlled from the app. When a TelePortraitLens snapshot is stored, the photo detail shows a dedicated section. FishEye also supports recording OSC parameters at capture time (such as active state, blur, focal length, field of view, and distortion). Display formatting such as units and conversions is still being refined, so photos taken with FishEye while VSA is running will show FishEye metadata as support expands.
 
 ### Normal Camera
 
@@ -129,6 +129,7 @@ You can check which camera was used for each photo in the gallery detail view.
 - VirtualLens2: Displayed as "VL2" or "VirtualLens2" with aperture, focal length, and exposure rows
 - Integral: Displayed as "Integral" with the five base rows and any saved additional values
 - TelePortraitLens: Displayed as "TelePortraitLens" with stored snapshot rows
+- FishEye: Displayed as "FishEye"; OSC parameters at capture time are recorded (display formatting and unit conversions are still being refined)
 - Normal camera: Displayed as "Normal Camera"
 
 Camera parameters are displayed in accordion format and can be expanded by clicking.
@@ -138,7 +139,7 @@ Camera parameters are displayed in accordion format and can be expanded by click
 See the [Game Settings Guide](game-config.md) for the settings used by VRChat integration:
 
 - **Display Settings**: Watch, output, and log folders plus OSC
-- **Plugins**: Steam, Virtual Desktop, and VRChat outage notifications
+- **Plugins**: Steam, Virtual Desktop, VRChat outage notifications, Camera Controller, and other optional plugins
 - **Time Machine**: Event timeline parsed from VRChat logs
 
 ## Troubleshooting

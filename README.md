@@ -54,16 +54,16 @@ Even if I am the only person who uses it, I build what I want to use. This is VS
 
 ## ドキュメント
 
-最新のドキュメントはGitHub Pagesで公開しています。
+最新のドキュメントはvsa.picturesで公開しています。
 
-このドキュメントはVSA v0.9.2を基準にしています。以前のバージョンでは、画面や利用できる機能が異なることがあります。
+このドキュメントはVSA v0.9.0の現行UIと操作を基準にしています。使用中のバージョンが0.9.0より前の場合、画面や利用できる機能が異なることがあります。
 
-- [ドキュメントトップ](https://fefaether.github.io/VSA-Mainapp/)
-- [利用規約](https://fefaether.github.io/VSA-Mainapp/ja/terms.html)
-- [プライバシーポリシー](https://fefaether.github.io/VSA-Mainapp/ja/privacy.html)
-- [ライセンス情報](https://fefaether.github.io/VSA-Mainapp/license.html)
-- [English Terms](https://fefaether.github.io/VSA-Mainapp/en/terms.html)
-- [English Privacy Policy](https://fefaether.github.io/VSA-Mainapp/en/privacy.html)
+- [ドキュメントトップ](https://vsa.pictures/help/ja/index.html)
+- [利用規約](https://vsa.pictures/help/ja/terms.html)
+- [プライバシーポリシー](https://vsa.pictures/help/ja/privacy.html)
+- [ライセンス情報](https://vsa.pictures/help/license.html)
+- [English Terms](https://vsa.pictures/help/en/terms.html)
+- [English Privacy Policy](https://vsa.pictures/help/en/privacy.html)
 
 ---
 
@@ -82,8 +82,8 @@ Even if I am the only person who uses it, I build what I want to use. This is VS
 | **ワールド検索** | 特定のワールドで撮った写真を検索 |
 | **フォルダ一括取り込み** | VRChat以外のフォルダからも取り込み可能 |
 | **テーマ切替** | ライト/ダーク/システム連動と3種類の配色プリセット |
-| **プラグイン** | Steam連携、Virtual Desktop連携、VRChat障害通知を必要なものだけ有効化 |
-| **OSC連携** | VRChatとカメラパラメータを送受信 |
+| **プラグイン** | Steam連携、Virtual Desktop連携、VRChat障害通知、カメラコントローラーを必要なものだけ有効化 |
+| **OSC連携** | VRChatからカメラパラメータを受信して撮影情報を自動記録（コントローラーはプラグインで有効化） |
 | **撮影者モード** | 全画面で撮影直後の写真を確認・比較 |
 | **画像レタッチ** | 明度・コントラスト・色温度・トーンカーブ調整 |
 | **複数言語対応** | 日本語・英語 |
@@ -96,7 +96,7 @@ Even if I am the only person who uses it, I build what I want to use. This is VS
 | **ユーザー検索** | 撮影時のユーザー情報から写真を検索 | ✅ |
 | **レタッチ** | 基本調整、フィルムルック、クロップ、写真比較 | ✅ |
 | **カメラ情報フレーム** | EXIF情報を重ねて書き出し。自動・横長・正方形・縦長のテンプレートにも対応 | ✅ |
-| **カメラコントローラー** | VirtualLens2、Integral、FishEye、TelePortraitLensのカメラパラメータをOSCで操作 | ✅ |
+| **カメラコントローラー（プラグイン）** | ゲーム関連設定の「プラグイン」で有効化すると、VirtualLens2、Integral、FishEye、TelePortraitLensのカメラパラメータをOSCで操作（新規インストール時はオフ） | ✅ |
 
 ---
 
@@ -142,7 +142,7 @@ JXL圧縮は大きなファイルほど時間がかかります（数秒～数�
 
 ### OSC連携を使いたい
 
-VRChat側でOSCを有効にし、ゲーム関連設定 > 画面設定で「OSC通信を有効化」をオンにしてください。受信ポートは既定で自動割り当てです。手動設定時の標準ポートはVSA受信 `9001`、VSA送信 `9000` です。使用するカメラ（VirtualLens2、Integral、FishEye、TelePortraitLens）のOSC出力を有効にするとカメラパラメータを取得できます。
+VRChat側でOSCを有効にし、ゲーム関連設定 > 画面設定で「OSC通信を有効化」をオンにしてください。標準ポートはVSA受信 `9001`、VSA送信 `9000` です。使用するカメラ（VirtualLens2、Integral、FishEye、TelePortraitLens）のOSC出力を有効にすると、撮影時のカメラパラメータを自動で記録できます（本体機能）。VSAからカメラを操作する「カメラコントローラー」を使いたい場合は、ゲーム関連設定 > **プラグイン**から有効にしてください（新規インストール時はオフ）。
 
 ### ワールド名やユーザー情報が表示されない
 
@@ -172,7 +172,7 @@ VRChat側でOSCを有効にし、ゲーム関連設定 > 画面設定で「OSC�
 
 VSA本体のソースコード、名称、ロゴ、独自UI、独自ドキュメントの権利は運営者または正当な権利者に帰属します。別途明示された範囲を除き、VSA本体はオープンソースソフトウェアとして提供されるものではありません。
 
-同梱または利用しているサードパーティソフトウェアには、それぞれのOSSライセンスが適用されます。詳細は[ライセンス情報](https://fefaether.github.io/VSA-Mainapp/license.html)を参照してください。
+同梱または利用しているサードパーティソフトウェアには、それぞれのOSSライセンスが適用されます。詳細は[ライセンス情報](https://vsa.pictures/help/license.html)を参照してください。
 
 ---
 

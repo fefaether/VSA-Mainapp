@@ -47,7 +47,7 @@ VSAは、npmパッケージおよびRust crateを含む複数のサードパー�
 
 ## 第三者名称について
 
-VRChat、VirtualLens2、Integral、X、Google、Cloudflare、Supabase、GitHub等の名称は、それぞれの権利者に帰属します。VSAは、VRChat Inc.、VirtualLens2、Integralおよび各権利者とは提携・承認・サポート関係にない非公式ツールです。
+VRChat、VirtualLens2、Integral、X、Google、Cloudflare、GitHub等の名称は、それぞれの権利者に帰属します。VSAは、VRChat Inc.、VirtualLens2、Integralおよび各権利者とは提携・承認・サポート関係にない非公式ツールです。
 
 ## お問い合わせ
 

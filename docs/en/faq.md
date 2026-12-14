@@ -123,17 +123,28 @@ On Windows Steam VRChat (App ID 438100), open Game Settings from the sidebar and
 
 If Steam is running, VSA will ask you to quit Steam and retry because Steam may overwrite a file changed while it is open. Existing third-party wrappers, cmd/PowerShell commands, complex syntax, and multiple `%command%` placeholders are not changed automatically for safety. Steam-side changes take precedence.
 
+If you enabled Steam integration before updating VSA, exit Steam completely. In Game Settings > **Plugins**, turn **Start VSA with VRChat** off and back on. Reopen Steam to use the updated launch options.
+
 ### VRChat still launches after uninstalling VSA
 
 The uninstaller attempts to restore VSA-managed Launch Options when they have not been changed. If Steam is running or another app changed the options, it leaves them untouched and continues uninstalling.
 
-In that case, before uninstalling, open VRChat's Steam properties and remove only the VSA portion containing `vsa-mainapp.exe` and `--minimized`. Keep wrappers for other apps and VRChat's own arguments.
+In that case, before uninstalling, open VRChat's Steam properties and remove only the VSA portion containing `vsa-mainapp.exe` and `--steam-launch` (`--minimized` in older settings). Keep wrappers for other apps and VRChat's own arguments.
 
 ---
 
 ### Game Settings tabs are missing
 
 Open **Game Settings** from the sidebar. The screen has **Display Settings**, **Plugins**, and **Time Machine** tabs. The similarly named Game Settings panel under Settings contains only folders and OSC.
+
+### Camera Controller does not appear in the sidebar
+
+Camera Controller is an optional plugin that is off by default on new installs (existing environments with a saved settings file keep it enabled).
+
+1. Open **Game Settings** from the sidebar
+2. Open the **Plugins** tab and turn on **Camera Controller**
+
+Automatic recording of camera metadata at capture time is a core feature and continues to work even with this plugin turned off. See the [Camera Controller Guide](controller-guide.md) for details.
 
 ### Notifications are not displayed
 

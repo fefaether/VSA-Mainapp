@@ -4,15 +4,15 @@
 
 ---
 
-> **Canonical source:** This GitHub Pages document is the latest official version. If bundled app copies or website summary pages differ, this page takes precedence.
+> Read the current [Privacy Policy](https://vsa.pictures/help/en/privacy.html) on the official VSA Help site.
 
-Last updated: June 23, 2026
+Last updated: December 2, 2026
 
 ## 1. Introduction
 
-This Privacy Policy explains how FefaEther (the "Operator") handles data in the photo management application "Virtual Snap Archive" ("VSA" or the "App") and the related website.
+This Privacy Policy explains how the Operator of Virtual Snap Archive (creator name: FefaEther, the "Operator") handles personal and user data in the photo management application "Virtual Snap Archive" ("VSA" or the "App") and the related website (`https://vsa.pictures`).
 
-VSA is local-first. Photos, thumbnails, metadata, and settings are primarily stored on your PC. Some features, including VSA account login, cloud storage, share links, X posting, and update checks, communicate with external services when you use them.
+VSA is designed around managing data on your own PC. Photos, thumbnails, metadata, and settings are primarily stored locally. Certain features—such as VSA account authentication, cloud storage, public albums, X posting, BOOTH Plus entitlement claims, and update checks—communicate with external services when you use them.
 
 ## 2. Data Stored Locally
 
@@ -23,69 +23,84 @@ The App primarily stores the following data on your PC:
 - App settings such as import folders, export destinations, display settings, and compression settings
 - User-created settings such as X posting presets
 
-Because users can choose watched folders and export destinations, VSA uses broad local file permissions. VSA does not collect or transmit unrelated files on your PC without a user-selected feature or setting.
+Because users can choose any watched folder and export destination, VSA requests broad local file access. VSA does not collect or transmit unrelated files on your PC without a user-selected feature or setting.
 
-## 3. Data Sent Externally
+## 3. Data Collected and Sent Externally
 
-The following features send data externally when used.
+The following features collect, send, or store data via the VSA website API or external services when used.
 
 ### 3.1 VSA Account and Authentication
 
-For login, email verification, OAuth login, and desktop app linking, data such as email address, authentication state, device information, and OAuth results may be sent to and stored by the VSA website and Supabase. The desktop app stores authentication-related information in a protected area on your device.
-
-If Google OAuth is used, Google's authorization screen and Google account information are used for authentication.
+For registration, sign-in, email verification codes, passkey authentication, OAuth login, and desktop app linking, data such as email address, authentication state, session data, display name, avatar image, device information, and OAuth login details are sent to and stored on VSA servers (Cloudflare D1). The desktop app stores authentication credentials in a protected area on your device.
 
 ### 3.2 Cloud Storage
 
-When cloud storage is enabled, selected photo files, file names, file sizes, MIME types, capture time, dimensions, and metadata are sent to the VSA website API and stored in cloud storage such as Cloudflare R2. Cloud storage is optional. Availability, plan, and limits may vary.
+When cloud storage is enabled, selected photo files, file names, file sizes, MIME types, capture time, dimensions, and metadata are sent to the VSA website API and stored in Cloudflare R2 and Cloudflare D1. Cloud storage is optional; availability, plans, and quotas vary.
 
-### 3.3 Share Links
+### 3.3 Share Links and Public Albums
 
-When share links are used, shared photos, link identifiers, and metadata needed for access conditions may be sent to the VSA website API.
+When public albums or shared event albums are used, shared photos, album metadata, link identifiers, and access settings are sent to and stored by the VSA website API.
 
 ### 3.4 X Posting
 
-When X posting is used, the post text, selected images, X account linking status, monthly usage count, and plan information are sent to the VSA website API. VSA shows the monthly limit and post content before posting, and posts to X only after the user explicitly confirms each post. X OAuth authorization links the account; it is not blanket consent for future posts.
+When X posting is used, post text, selected images, X account linking status, monthly usage points, and plan information are sent to the VSA website API. VSA shows your monthly limit and post content before posting, and posts to X only after you explicitly confirm each post. Linking your X account only prepares the posting feature; linking alone never posts automatically.
 
-### 3.5 Turnstile
+### 3.5 BOOTH "Early Supporter Edition (¥600)" Plus Entitlement Claims
 
-The website may use Cloudflare Turnstile on registration, login, verification, and related screens to prevent abuse. When Turnstile is used, Cloudflare may process IP address, User-Agent, browser/network signals, and related data.
+When a purchaser of the BOOTH "Early Supporter Edition (¥600)" submits a claim for the included 30-day VSA Plus entitlement, we collect and process:
 
-### 3.6 External APIs and Update Checks
+- Purchaser name, target VSA account email address, BOOTH order number, and optional notes submitted through the claim form
+- Claim ID messages sent from the purchasing BOOTH account to our shop and the verification record matched against BOOTH order history (product, variation, and payment completion)
 
-Server status features may request VRChat status and Steam-related APIs. App update checks may access GitHub Releases or related update endpoints.
+This information is used solely to verify eligible purchases, issue the 30-day Plus entitlement, prevent duplicate or fraudulent claims, and respond to support inquiries.
+
+### 3.6 Cookies, Local Storage, Abuse Prevention, Analytics, and External APIs
+
+- **Cookies and Local Storage**: The website uses cookies and browser local storage to maintain sign-in sessions, theme preferences, and analytics consent settings.
+- **Cloudflare Turnstile**: Used on registration, login, and verification screens to prevent abuse. Cloudflare may process IP address, User-Agent, and browser/network environment information.
+- **Google Analytics 4 (GA4)**: Loaded on the website only after you opt in via analytics settings. When enabled, page URLs, referrers, device/browser info, and screen interaction events are sent to Google.
+- **Contact Form (Google Forms)**: When you use the embedded contact form, submitted details and connection data are transmitted to Google.
+- **Transactional Email**: Cloudflare Email or equivalent mail delivery services are used to send verification codes, password resets, email-change notices, and invitation emails.
+- **External APIs and Update Checks**: Server status features may query VRChat and Steam public status APIs. App update checks access GitHub Releases or related endpoints.
 
 ## 4. Purposes of Use
 
 The Operator uses collected data for:
 
-- Providing the App and related website
-- Running user-selected features such as photo management, cloud storage, share links, and X posting
-- Managing login state, plans, and monthly usage counts
-- Preventing abuse, spam, and excessive use
-- Investigating incidents, improving security, and providing support
+- Providing and maintaining the App and related website
+- Running user-selected features such as photo management, cloud storage, public albums, and X posting
+- Managing authentication, plans, monthly posting points, and entitlement periods
+- Verifying BOOTH Early Supporter Edition (¥600) orders, issuing VSA Plus entitlements, and preventing duplicate or fraudulent claims
+- Preventing abuse, spam, and excessive load
+- Investigating incidents, improving security and quality, and providing user support
 
-## 5. Third-Party Services
+## 5. External Services and External Data Transmission Notice
 
-VSA may use the following third-party services:
+VSA may transmit or store data with the following external services to provide features, prevent abuse, and improve the service. Because these providers operate globally, data may be stored or processed on servers outside Japan (including the United States). Each provider's own privacy policy and terms also apply.
 
-- Supabase: authentication, database, and session management
-- Cloudflare R2: cloud photo storage
-- Cloudflare Turnstile: bot and abuse prevention
-- Cloudflare Workers: website and API hosting
-- Google: Google OAuth login
-- X: X account linking and posting
-- GitHub: update distribution
+| Recipient / Service | Primary Data Transmitted or Processed | Purpose |
+| --- | --- | --- |
+| Cloudflare (Workers / D1 / R2 / Email) | Account data, uploaded photos and metadata, BOOTH claim/verification records, transactional emails | Website/API hosting, authentication, storage, email delivery |
+| Cloudflare Turnstile | IP address, User-Agent, browser and network environment information | Bot and abuse prevention |
+| Google (Google Analytics 4, opt-in only) | Page URLs, referrers, device/browser info, screen interaction events | Website analytics and improvement |
+| Google (Google Forms / OAuth) | Contact form entries, OAuth credentials, connection data | Support inquiries and Google sign-in |
+| X (X Corp.) | OAuth linking info, user-selected post text and images | X account linking and user-confirmed posting |
+| GitHub | Update check requests (IP address, User-Agent, etc.) | Checking latest releases and installer downloads |
+| VRChat / Steam (Public status APIs) | Status check requests | Displaying service status |
 
-Each third-party service may also apply its own privacy policy and terms.
+## 6. Data Retention, Deletion, and Disclosure Requests
 
-## 6. Data Deletion
+Local data can be deleted by removing the App's storage folders, database, and settings files on your PC.
 
-Local data can be deleted by removing the App's storage folders, database, and settings files. To request deletion of cloud data, account data, share link data, or X account linking data, use the account features on the related website or contact the Operator.
+To delete cloud photos, account data, share links, or X linking data, use the account deletion feature in web account settings or contact the Operator below. Even after account deletion, residual copies may remain temporarily in system logs or backups before being automatically purged.
 
-## 7. Security
+For **BOOTH entitlement claim and verification records**, to prevent duplicate issuance and maintain transaction audit integrity, the link to your user account is cleared upon account deletion, while necessary claim details (such as order number, purchaser name, and verification records) may be retained for the required period.
 
-The Operator applies reasonable safeguards, including encrypted transport, protected on-device storage, and access controls. However, no internet transmission or digital storage is completely secure.
+To request notification of purposes of use, disclosure, correction, addition, deletion, or suspension of use of retained personal data—or to request disclosure of the Operator's legal name and address under applicable Japanese law—please email the contact address below. After verifying your identity, we will respond without delay in accordance with law.
+
+## 7. Security and Incident Response
+
+The Operator applies reasonable safeguards, including encrypted transport, protected on-device storage, and access controls. In the event of a personal data breach, loss, or unauthorized disclosure, the Operator will investigate the cause, take steps to prevent further harm, and report to authorities and notify affected individuals as required by law. However, no internet transmission or digital storage is completely secure.
 
 ## 8. Minors
 
@@ -97,6 +112,6 @@ This Policy may be updated due to feature additions, third-party service changes
 
 ## 10. Contact
 
-For privacy questions, contact:
+For privacy inquiries or data requests, contact:
 
 virtualsnaparchive@gmail.com

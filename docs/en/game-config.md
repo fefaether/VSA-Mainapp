@@ -10,7 +10,7 @@ Open **Game Settings** from the VSA sidebar.
 
 ---
 
-Game Settings controls VRChat photo import, log parsing, OSC communication, and the optional startup plugins. Changes are saved automatically; there is no Save button. The **Game Settings** panel under Settings contains only Display Settings (folders and OSC); open the three-tab screen from the sidebar.
+Game Settings controls VRChat photo import, log parsing, OSC communication, and optional plugins. Changes are saved automatically; there is no Save button. The **Game Settings** panel under Settings contains only Display Settings (folders and OSC); open the three-tab screen from the sidebar.
 
 Some current labels in these screens are Japanese even when the rest of the app is localized.
 
@@ -22,7 +22,7 @@ Some current labels in these screens are Japanese even when the rest of the app 
 The top tab bar contains three tabs:
 
 - **Display Settings**: Watch, output, and log folders plus OSC
-- **Plugins**: Steam, Virtual Desktop, and VRChat outage notifications
+- **Plugins**: Optional features such as Steam, Virtual Desktop, VRChat outage notifications, and Camera Controller
 - **Time Machine**: VRChat log event timeline
 
 ### Monitoring status
@@ -73,14 +73,14 @@ C:\Users\[Username]\AppData\LocalLow\VRChat\VRChat
 
 ### OSC settings
 
-OSC (Open Sound Control) lets VSA receive camera parameters from VirtualLens2, Integral, FishEye, and TelePortraitLens.
+OSC (Open Sound Control) lets VSA receive camera parameters from VirtualLens2, Integral, FishEye, and TelePortraitLens and automatically record them when you take photos (core feature). These ports are also used when the optional Camera Controller plugin is enabled.
 
 - **Enable OSC communication**: Turns OSC communication on.
 - **Start OSC automatically when the game starts**: Starts OSC when VRChat is detected. This switch is disabled while OSC is off.
 - **VSA receive port (VRChat sends)**: Port for messages from VRChat to VSA; default `9001`.
 - **VSA send port (VRChat receives)**: Port for messages from VSA to VRChat; default `9000`.
 
-VSA assigns its receive port automatically by default. Standard manual ports are VSA receive `9001` and VSA send `9000`. Under **Send destination mode**, choose a manual port or the port discovered through OSCQuery. When using a fixed receive port, make sure it does not overlap with another OSC app.
+VRChat's standard pairing is VSA receive `9001` and VSA send `9000`. If another OSC application uses a port, change the corresponding values on both sides. If the receive port is busy, VSA may move to another port and show a warning.
 
 ### Automatic saving
 
@@ -114,6 +114,16 @@ VSA checks the official VRChat status and notifies you about outages and mainten
 
 The detail view also shows the overall status, possible stale data, last check, next update, online player count, maintenance, unresolved incidents, and per-component server status. **Manual refresh** has a 60-second cooldown. **View official details** opens the official VRChat status page.
 
+### Camera Controller
+
+Adds the Camera Controller screen to the sidebar so you can adjust VRChat camera parameters from VSA over OSC.
+
+- Off by default on new installs (existing environments with saved settings keep it enabled).
+- Turning it off hides the screen from the sidebar, titlebar tabs, and tutorials, and stops controller OSC polling.
+- **Automatic recording of camera metadata is a core feature**, so camera info continues to be recorded with this plugin off as long as OSC is enabled in Display Settings.
+
+See the [Camera Controller Guide](controller-guide.md) for usage and supported cameras.
+
 ## Time Machine
 
 Search and review events parsed from VRChat logs. A correct log-folder setting is required.
@@ -145,7 +155,7 @@ The event table shows time, event type, world, and user. Click a user name to fi
 ### OSC camera information is missing
 
 1. Enable **OSC communication**.
-2. Enable OSC in VRChat, then check the active receive port and send destination in Game Settings.
+2. Enable OSC in VRChat and verify VSA receive `9001` / VSA send `9000` (or the corresponding custom values).
 3. Enable OSC output in the camera you use (VirtualLens2, Integral, FishEye, or TelePortraitLens).
 4. Check for port conflicts and firewall rules. Also check whether VSA warned that it moved the receive port.
 

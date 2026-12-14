@@ -18,7 +18,8 @@ Open “JXL Compression” from the sidebar to configure automatic archiving.
 
 - Choose an age threshold of 1, 2, 3, 4, 6, or 12 months.
 - While VSA is running, it checks for eligible older PNG files once per day.
-- Archives are stored in `VSA-Archive` under the current photo output folder. Changing the photo output folder also updates the archive destination.
+- By default, archives are stored in `VSA-Archive` under the photo output folder. Click "Change" to choose another folder; new archives are saved there from the next compression. Existing archives are not moved. Click "Use default" to return to the default folder.
+- If you moved archives elsewhere yourself, click "Find moved archives" and choose the new folder to link them back to your photos. Only files with exactly matching content are relinked, and no files are moved or changed.
 - Photos organized by month are moved to reversible JXL storage with their metadata preserved.
 - Opening an archived photo creates a temporary PNG for viewing without changing the archive itself.
 

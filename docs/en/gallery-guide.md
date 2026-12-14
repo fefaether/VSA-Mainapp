@@ -18,15 +18,14 @@ The gallery screen allows you to view imported photos in a list format, check de
 
 ## Display Modes
 
-The gallery has three display modes.
+The gallery toolbar lets you switch the display format and the grouping.
 
 ### Grid View
 
 Displays photos in a thumbnail grid format.
 
 - Easy to visually check images
-- Adjustable thumbnail size (50px-300px)
-- Date-based grouping (when thumbnail size is small)
+- Adjust how many columns appear in each row
 
 ### Table View
 
@@ -36,15 +35,19 @@ Displays photos in a list format.
 - Click column headers to sort
 - Resizable columns
 
-Switch display modes using the toolbar button.
+Switch between grid and table with the toolbar icons.
 
-### Group View
+### Grouping
 
-Groups photos by capture date. Like grid view, the thumbnail size can be adjusted.
+In grid view, choose how photos are arranged with "Grouping" in the toolbar. Table view does not use grouping; sort with the column headers instead.
 
-### Folder View
+| Grouping | Description |
+|----------|-------------|
+| No grouping | Shows all photos in a single grid |
+| By date | Groups photos by capture date. When sorted by world name, this becomes "By world" and groups photos by world |
+| By folder | Browse photos by folder. Use the breadcrumb to move between levels, see child folders and photos stored directly in the folder, and search for folders by name or path |
 
-Select the folder icon in the toolbar to switch to Folder View. Open a folder to browse its child folders and photos stored directly in that folder. Use the breadcrumb to move between levels, or search for folders by name or path.
+When the window is narrow, toolbar buttons drop their text and show only icons, and actions that do not fit move into the "…" menu.
 
 ## Sorting
 
@@ -85,12 +88,12 @@ You can also adjust the size using the slider in the toolbar.
 
 ## Image Detail Sidebar
 
-Click a photo to display a sidebar on the right showing detailed information. In a wide window, the sidebar sits alongside the photo grid.
+Click a photo to display a sidebar on the right showing detailed information.
 
 ### Displayed Information
 
 **Basic Info:**
-- Preview image (click to open the large viewer, where you can zoom and move between photos)
+- Preview image (click to open in default app)
 - File path
 - File hash
 
@@ -108,7 +111,7 @@ Click a photo to display a sidebar on the right showing detailed information. In
 
 For Normal Camera photos, VSA records and displays only parameters it can confirm over OSC at capture time. Unconfirmed values are not included, and available fields depend on what OSC provides.
 
-For a Normal Camera photo registered locally with its PNG file present, open **Correct Focus mode** under **Normal Camera** in the photo details, choose a **Focus mode**, and click **Save**. The selection is written to the photo's PNG, and the photo details refresh after a successful save. The existing screenshot may not show this control.
+Photo details show the recorded focus mode for confirmed Normal Camera photos. When the mode is unspecified, the details show the camera’s startup default, **Off**.
 
 Camera information is displayed in an accordion format and can be expanded by clicking.
 
@@ -178,73 +181,59 @@ See [Person Search Guide](person-search-guide.md) for details.
 
 ## Bulk Selection Feature
 
-Select multiple photos simultaneously to add favorites, add to albums, or move photos to trash.
+Select multiple photos at once to add them to favorites, add them to an album, or move them to the trash.
 
 ### Start Selection Mode
 
-**Steps**:
-1. Open Gallery tab
-2. Click "Selection Mode" button in toolbar
-3. Bulk selection mode enables
-4. Toolbar display changes showing selection operation buttons
+1. Open the Gallery tab
+2. Click "Selection Mode" in the toolbar
+3. The selection tray appears in the lower left of the screen
+
+The selection tray shows how many photos are selected and the actions available for them.
 
 ### Photo Selection and Deselection
 
-**Selection Method**:
-- Grid view: Click thumbnail to select
-- Table view: Click row to select
-- Click selected photos again to deselect
+**How to select**:
+- Grid view: Click a thumbnail
+- Table view: Click a row
+- Click a selected photo again to deselect it
 
-**Select All**:
-1. Click "Select All" button in toolbar
-2. All photos on screen select
-
-**Deselect**:
-1. When all photos are selected, click "Select All" again
-2. Or click "Cancel" to leave selection mode
-3. All selections clear
+**Select all and clear selection**:
+- "Select all" in the selection tray selects every photo in the current filter results
+- While photos are selected, the same button becomes "Clear selection". It clears all selections and keeps selection mode on
 
 ### Selection Display
 
-Selected photos show:
-
-- Grid view: Checkmark on thumbnail
-- Table view: Row highlight, checkbox on left
-- Toolbar shows "n selected"
+- Grid view: A check mark on the thumbnail
+- Table view: The row is highlighted with a checkbox on the left
+- The selection tray shows the number of selected photos
 
 ### Bulk Operations
 
-With multiple photos selected, perform these operations:
+With photos selected, use the selection tray for the following actions. When the window is narrow, buttons show only icons and actions that do not fit move into the "More actions" menu.
 
 #### Add Favorites in Bulk
 
-**Steps**:
-1. Select multiple photos
-2. Click "Add to Favorites" button in toolbar
-3. All selected photos add to favorites
+1. Select photos
+2. Click "Add to favorites" in the selection tray
 
 #### Move to Trash in Bulk
 
-**Steps**:
-1. Select multiple photos
-2. Click "Move to Trash" button in toolbar
-3. Click "Move" in confirmation dialog
-4. All selected photos move to trash
+1. Select photos
+2. Click "Move to trash" in the selection tray
+3. Confirm in the dialog
 
 #### Add to an Album in Bulk
 
-1. Select multiple photos
-2. Click "Add to Album" in the toolbar
-3. Choose the destination album
+1. Select photos
+2. Click "Add to album" in the selection tray
+3. Choose the album
 
-Up to 200 photos can be added at once.
+You can add up to 200 photos at a time.
 
 ### Exit Selection Mode
 
-**Steps**:
-1. Click "End Selection Mode" button in toolbar again
-2. Or click "Cancel" button
-3. Selection mode ends, all selections clear
+Click "Exit selection mode" in the selection tray, or click the same toolbar button again. All selections are cleared.
 
 ## Trash Tab
 
@@ -268,35 +257,33 @@ Trash view uses a thumbnail grid. Each card shows the world name and days remain
 
 ### Restore Feature
 
-Restore deleted photos to gallery.
+Restore deleted photos to the gallery.
 
-**Steps**:
+**Restore all**:
 1. Open the Trash tab
-2. Click **Selection Mode**
-3. Select the photo cards to restore
-4. Click **Restore** in the toolbar
-5. Confirm the action
-6. Photos return to the gallery
+2. Click "Restore all"
+3. Confirm in the dialog
 
-**Bulk Restore**:
-1. Select multiple photos
-2. Click "Restore" button in toolbar
-3. All selected photos restore
+**Restore selected photos**:
+1. Click "Selection Mode"
+2. Select the photo cards to restore
+3. Click "Restore (n)"
+4. Confirm in the dialog
 
 ### Permanently Delete Feature
 
-Delete the photo file, thumbnail, and related data from VSA's trash. This cannot be undone.
+Deletes the photo files, thumbnails, and related information from the VSA trash. This cannot be undone.
 
-**Steps**:
-1. Open the Trash tab and click **Selection Mode**
+**Delete all**:
+1. Open the Trash tab
+2. Click "Delete all"
+3. Confirm in the dialog. All photos in the trash are permanently deleted
+
+**Delete selected photos**:
+1. Click "Selection Mode"
 2. Select the photo cards to delete
-3. Click **Delete** in the toolbar
-4. Confirm the action
-
-**Bulk Permanent Delete**:
-1. Select multiple photos
-2. Click **Delete** in the toolbar
-3. Confirm the action
+3. Click "Delete (n)"
+4. Confirm in the dialog
 
 ### Notes
 
@@ -331,7 +318,5 @@ The gallery performs smoothly even with large numbers of images thanks to virtua
 - Lazy loading of thumbnails
 
 ## Filters
-
-Use **Camera Settings** in the filter menu to narrow results by camera type or capture settings.
 
 Use the filter button in the toolbar to filter by capture date range, metadata presence, world name, username, or folder. Enter multiple usernames separated by commas for an AND search. Under **Folders**, search by folder name or path and select one or more folders; photos in the selected folders and their descendants are included. Use **Reset** in the filter menu to clear the conditions.
