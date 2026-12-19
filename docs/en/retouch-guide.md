@@ -27,7 +27,7 @@ Retouch edits a photo and exports the result as a separate file; it does not ove
 
 Select two or more photos from the filmstrip to enter comparison (up to four). With one photo selected, click **Compare** in the title bar to include its adjacent photo.
 
-In comparison, toggle **Before/After** for each photo. When comparing two photos, switch between side-by-side and top/bottom layouts. Use **Apply target** to choose all comparison photos or only the focused photo. Click **Back** to leave comparison; if you made edits, choose whether to keep or discard them.
+In comparison, toggle **Before/After** for each photo. When comparing two photos, switch between side-by-side and top/bottom layouts. Use **Replace** to swap in another photo. Zoom stays in sync across the compared photos. Use **Apply target** to choose all comparison photos or only the focused photo. Click **Back** to leave comparison; if you made edits, choose whether to keep or discard them.
 
 ## Standard tab
 
@@ -67,9 +67,9 @@ Open **Film Look** in Advanced to choose a look and amount, then adjust grain st
 
 ## Crop and rotation
 
-1. In the **Crop** tab, choose **Specify crop area**.
-2. Drag the crop area on the preview to move or resize it.
-3. If needed, choose **Free / Original / 1:1 / 4:3 / 3:2 / 16:9 / 9:16 / 4:5**.
+1. In the **Crop** tab, click **Select custom area** and drag on the photo to draw the area. To crop by ratio, choose **Free / Original / 1:1 / 4:3 / 3:2 / 16:9 / 9:16 / 4:5**.
+2. Drag the area to move it, or drag its corners and edges to resize it.
+3. Click **Rotate crop frame** to switch between landscape and portrait.
 4. Use **Clear crop** to remove the range.
 
 The range is committed as you drag; there is no separate **Apply** button. The selected range is included in the export. Rotate with the 90-degree buttons below the preview; rotation is part of the edit history.

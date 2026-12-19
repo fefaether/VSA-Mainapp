@@ -83,6 +83,10 @@ Choose the UI language for the entire application.
 
 **Note**: Some interface text may still appear in Japanese.
 
+### Screen width
+
+Choose whether each settings-type screen, such as Settings, Game Settings, and Camera Controller, uses the full width or stays centered. Screens that show photos always use the full width.
+
 ### Theme Color Selector
 
 Choose an accent color for the application interface.

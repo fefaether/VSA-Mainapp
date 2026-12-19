@@ -114,6 +114,14 @@ VSA checks the official VRChat status and notifies you about outages and mainten
 
 The detail view also shows the overall status, possible stale data, last check, next update, online player count, maintenance, unresolved incidents, and per-component server status. **Manual refresh** has a 60-second cooldown. **View official details** opens the official VRChat status page.
 
+### VRChat Cache Location
+
+Stores the VRChat cache in a folder outside the C drive. Choose a folder, then click **Move the current cache and save** or **Save the setting only**. The change applies from the next VRChat launch.
+
+- Close VRChat before moving the cache. VSA can't be closed while the cache is moving. If you cancel, the original cache and setting stay as they were.
+- Network drives, OneDrive folders, and drive roots can't be used.
+- Use **Restore previous location** or **Reset to default (C drive)** to go back.
+
 ### Camera Controller
 
 Adds the Camera Controller screen to the sidebar so you can adjust VRChat camera parameters from VSA over OSC.
