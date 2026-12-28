@@ -83,7 +83,7 @@ Click **Export** in the title bar and choose a format and preset:
 - **For X**: a local image-export size preset that fits within 1920×1080 px
 - **For VRChat website**: set the maximum long side (640–8192 px)
 
-Confirm the destination and filename to save a separate file. The output folder opens after a successful export. The dialog cannot be closed while export is running.
+Confirm the destination and filename to save a separate file. The output folder opens after a successful export. While export is running, the dialog shows progress and elapsed time and cannot be closed.
 
 ## EXIF Studio (camera info frames)
 

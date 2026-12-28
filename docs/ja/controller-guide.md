@@ -83,7 +83,7 @@ VirtualLens2タブは以下のセクションで構成されています：
 ### 対応カメラの操作
 
 - **Integral**: 専用タブでレンズ、フォーカス、シャッター、ボケ、収差、表示設定を操作できます。初期化とカメラ起動／停止を利用できます。
-- **FishEye**: レンズの有効化、ぼかしの有効化・量を操作できます。焦点距離、画角、歪み係数は読み取り専用です。
+- **FishEye**: レンズの有効化、ぼかしの有効化、Aperture（焦点範囲）を操作できます。BokehPower（ボケ量）、FOV（画角）、Distortion Multiple（歪み倍率）は読み取り専用です。
 - **TelePortraitLens**: レンズの有効化、Main FOV、前後のボケ、AutoFocus、AutoFocus Dof、WorldFixを操作できます。
 
 ## Integral カメラ制御

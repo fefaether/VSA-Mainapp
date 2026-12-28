@@ -80,7 +80,7 @@ If focus, aberration, composition, or other values were saved, the photo detail'
 
 ### FishEye / TelePortraitLens
 
-When the Camera Controller plugin is enabled, both can also be controlled from the app. When a TelePortraitLens snapshot is stored, the photo detail shows a dedicated section. FishEye also supports recording OSC parameters at capture time (such as active state, blur, focal length, field of view, and distortion). Display formatting such as units and conversions is still being refined, so photos taken with FishEye while VSA is running will show FishEye metadata as support expands.
+When the Camera Controller plugin is enabled, both can also be controlled from the app. When a TelePortraitLens snapshot is stored, the photo detail shows a dedicated section. FishEye also supports recording OSC parameters at capture time (such as active state, focus range, bokeh power, field of view, zoom, distortion, and aspect ratio). Display formatting such as units and conversions is still being refined, so photos taken with FishEye while VSA is running will show FishEye metadata as support expands.
 
 ### Normal Camera
 

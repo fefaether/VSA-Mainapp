@@ -167,7 +167,7 @@ Open the bell icon in the bottom status bar to review notification history. Open
 This panel appears after Notification and before Shortcut when Developer Mode is enabled. VR Mode is a beta feature; read the in-app notice before using it.
 
 - **Open new photos in VR preview**: Automatically shows VSA's VR capture mode when a new photo is detected.
-- **VR preview curvature**: Adjusts the curvature of the photo surface shown in VR.
+- **VR diagnostics**: Shows the SteamVR and VR helper connection status and refreshes automatically. If something is not working, click **Restart VR helper**.
 
 ## Shortcut Panel
 

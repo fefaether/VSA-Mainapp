@@ -83,7 +83,7 @@ Parameter changes are sent to the connected VRChat instance over OSC. The camera
 ### Supported camera tabs
 
 - **Integral**: Operate lens, focus, shutter, bokeh, aberration, and display settings. The tab provides reset and camera start/stop controls.
-- **FishEye**: Toggle the lens and blur, and adjust blur amount. Focal length, FOV, and distortion are read-only.
+- **FishEye**: Toggle the lens and blur, and adjust Aperture (focus range). BokehPower (blur amount), FOV, and Distortion Multiple are read-only.
 - **TelePortraitLens**: Toggle the lens, adjust Main FOV and front/back bokeh, and control AutoFocus, AutoFocus Dof, and WorldFix.
 
 ## Integral Camera Control

@@ -108,6 +108,7 @@ Click a photo to display a sidebar on the right showing detailed information.
 - VirtualLens2 parameters (Aperture, FocalLength, Exposure, etc.)
 - Integral parameters (ShutterSpeed, BokehShape, etc.)
 - Stored TelePortraitLens snapshot values when available
+- FishEye parameters (recorded Lens and DoF values)
 
 For Normal Camera photos, VSA records and displays only parameters it can confirm over OSC at capture time. Unconfirmed values are not included, and available fields depend on what OSC provides.
 
@@ -181,13 +182,13 @@ See [Person Search Guide](person-search-guide.md) for details.
 
 ## Bulk Selection Feature
 
-Select multiple photos at once to add them to favorites, add them to an album, or move them to the trash.
+Select multiple photos at once to add them to favorites, add them to an album, rotate them, or move them to the trash.
 
 ### Start Selection Mode
 
 1. Open the Gallery tab
 2. Click "Selection Mode" in the toolbar
-3. The selection tray appears in the lower left of the screen
+3. The selection tray appears in the lower right of the screen
 
 The selection tray shows how many photos are selected and the actions available for them.
 
@@ -223,10 +224,21 @@ With photos selected, use the selection tray for the following actions. When the
 2. Click "Move to trash" in the selection tray
 3. Confirm in the dialog
 
+#### Rotate in Bulk
+
+1. Select photos
+2. Click "Rotate 90° right" in the selection tray. To rotate 90° left or 180°, open "Change rotation direction" next to it
+
+There is no confirmation dialog; the original files are overwritten right away. To undo, rotate in the opposite direction.
+
+- PNG (the standard format for VRChat photos) keeps its image quality no matter how many times you rotate it. Photo metadata is kept too
+- JPEG is compressed again, so quality drops slightly each time
+- JXL-archived photos are not rotated. Restore them first
+
 #### Add to an Album in Bulk
 
 1. Select photos
-2. Click "Add to album" in the selection tray
+2. Click "Album" in the selection tray, then choose "Add to album"
 3. Choose the album
 
 You can add up to 200 photos at a time.
